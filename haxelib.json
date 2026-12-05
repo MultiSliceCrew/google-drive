@@ -1,0 +1,12 @@
+{
+	"name": "google-drive",
+	"url": "https://github.com/MultiSliceCrew/google-drive",
+	"license": "MIT",
+	"tags": ["google", "drive", "cloud", "oauth", "lime", "cpp", "js", "mobile"],
+	"description": "Google Drive for Haxe: sign in with a device code or the browser, list, search, upload, download, share and sync files, including the hidden app data folder.",
+	"version": "1.0.0",
+	"releasenote": "First release.",
+	"classPath": "src",
+	"contributors": ["Brenninho123"],
+	"dependencies": {}
+}
